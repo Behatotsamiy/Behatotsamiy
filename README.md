@@ -54,8 +54,8 @@ Built with **Grammy** + Node.js.
 ---
 
 ## 📞 Contacts
-- Telegram: **@yourusername**
-- Email: **your@mail.com**
+- Telegram: **@behruzNiyoziy**
+- Email: **bahtiyorov757@gmail.com**
 
 ---
 

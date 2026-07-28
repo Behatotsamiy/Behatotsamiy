@@ -54,7 +54,7 @@ Built with **Grammy** + Node.js.
 ---
 
 ## 📞 Contacts
-- Telegram: **@behruzNiyoziy**
+- Telegram: **@behruzAnNiyaziy**
 - Email: **bahtiyorov757@gmail.com**
 
 ---

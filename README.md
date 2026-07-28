@@ -11,8 +11,8 @@
 ## 🚀 About Me
 - Fullstack developer from Uzbekistan  
 - Building web apps, mobile apps, and Telegram bots  
-- Currently working on **GasGo**  
-- Learning C++ and improving backend skills  
+- Currently working on **emsCRM, Switch, BunyodAPP**  
+- Learning C++, Python and improving backend skills  
 - 1.5+ years of fullstack development experience  
 - Using React, Leaflet, MongoDB, NestJS, Vite, Tailwind, React Native, PostgreSQL
 
